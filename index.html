@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScsHub - Online Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="intro-screen" id="introScreen">
+        <div class="intro-content">
+            <h1>Scs<span>Hub</span></h1>
+            <p>CREATE YOUR <br>
+                FUTURE</p>
+            <div class="progress-box">
+                <div class="progress-line" id="progressBar"></div>
+            </div>
+            <h2><span id="counter">0</span>%</h2>
+            <p class="loading-text">Wait 2 seconds...</p>
+        </div>
+    </div>
+
+    <header class="header">
+        <a href="#" class="logo">Scs<span>Hub.</span></a>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#teachers">Teachers</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-right">
+            <button class="bag-button" id="openCart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span>My Bag</span>
+                <b id="cartCount">0</b>
+            </button>
+            <button class="menu-button" id="menuButton">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="top-label">
+                    <i class="fa-solid fa-bolt"></i>
+                   Your Learning Journey Starts Here
+                </span>
+
+                <h1>Create Your <span>Future</span></h1>
+
+                <p>
+                    Learn new skills, explore technology and build your future.
+                    Start learning today with ScsHub.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#courses" class="primary-button">Explore Courses <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#about" class="secondary-button">Learn More</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>7+</h3>
+                        <p>Courses</p>
+                    </div>
+                    <div>
+                        <h3>500+</h3>
+                        <p>Students</p>
+                    </div>
+                    <div>
+                        <h3>10+</h3>
+                        <p>Teachers</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="online.jpg" alt="Online learning">
+                <div class="image-card">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <div>
+                        <h4>Start Learning</h4>
+                        <p>Your future starts now</p>
+                    </div>
+                </div>
+                <div class="image-circle"></div>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="section-heading">
+                <span>ABOUT SCSHUB</span>
+                <h2>Learn More. <span>Do More.</span></h2>
+                <p>Everything you need to improve your skills and reach your goals.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                   
+                    <h3>Modern Learning</h3>
+                    <p>Learn with modern tools and useful lessons.
+                        You Never Stop Learning. Always Keep Growing.
+                        and Improving Your Skills. and You Can Learn New Skills and Improve Your Knowledge.
+                    </p>
+                </div>
+                <div class="about-card">
+                    
+                    <h3>Expert Teachers</h3>
+                    <p>Study with teachers who help you grow.
+                        and guide you through your learning journey. Our teachers are experts in their fields and are passionate about sharing their knowledge with students.
+
+                    </p>
+                </div>
+                <div class="about-card">
+                   
+                    <h3>New Skills</h3>
+                    <p>Build skills that can help your future.
+                        and help you achieve your goals. Our courses are designed to help you learn new skills and improve your existing ones. You can learn at your own pace and on your own schedule.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="courses section" id="courses">
+            <div class="section-heading">
+                <span>OUR COURSES</span>
+                <h2>Choose Your <span>Course</span></h2>
+                <p>Find a course and start learning something new.</p>
+            </div>
+
+            <div class="course-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=85" alt="Python">
+                        <span>PROGRAMMING</span>
+                    </div>
+                    <div class="course-info">
+                        <h3>Python</h3>
+                        <p>Learn coding from the beginning.
+                            It is a high-level programming language that is widely used for web development, data analysis, artificial intelligence, and more. Python is known for its simplicity and readability, making it a great choice for beginners.
+                        </p>
+                        <div class="course-bottom">
+                            <strong>$25</strong>
+                            <button class="add-button" data-id="1" data-name="Python" data-price="25">
+                                Add to Bag <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=900&q=85" alt="English">
+                        <span>LANGUAGE</span>
+                    </div>
+                    <div class="course-info">
+                        <h3>English</h3>
+                        <p>Improve your English skills.
+                            english is a global language that can open doors to new opportunities. Learning English can help you communicate with people from different cultures, access information and resources, and enhance your career prospects.
+                        </p>
+                        <div class="course-bottom">
+                            <strong>$20</strong>
+                            <button class="add-button" data-id="2" data-name="English" data-price="20">
+                                Add to Bag <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=85" alt="B1">
+                        <span>ENGLISH LEVEL</span>
+                    </div>
+                    <div class="course-info">
+                        <h3>B1 English</h3>
+                        <p>Build your intermediate English.
+                            create your intermediate English skills. B1 English is a level of proficiency that allows you to communicate effectively in everyday situations. You will learn to understand and use a range of vocabulary and grammar structures, as well as develop your listening, speaking, reading, and writing skills.
+                        </p>
+                        <div class="course-bottom">
+                            <strong>$22</strong>
+                            <button class="add-button" data-id="3" data-name="B1 English" data-price="22">
+                                Add to Bag <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=85" alt="B2">
+                        <span>ENGLISH LEVEL</span>
+                    </div>
+                    <div class="course-info">
+                        <h3>B2 English</h3>
+                        <p>Improve your advanced language skills.
+                            skills. B2 English is an advanced level of English proficiency that allows you to communicate effectively in a variety of situations. It is suitable for those who want to study or work in an English-speaking environment.
+                        </p>
+                        <div class="course-bottom">
+                            <strong>$28</strong>
+                            <button class="add-button" data-id="4" data-name="B2 English" data-price="28">
+                                Add to Bag <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="PET">
+                        <span>EXAM PREPARATION</span>
+                    </div>
+                    <div class="course-info">
+                        <h3>PET</h3>
+                        <p>Prepare for your PET exam.
+                            pet is a test that measures your English language skills at the B1 level. It is designed for people who want to study or work in an English-speaking environment. The test assesses your reading, writing, listening, and speaking skills.
+                        </p>
+                        <div class="course-bottom">
+                            <strong>$24</strong>
+                            <button class="add-button" data-id="5" data-name="PET" data-price="24">
+                                Add to Bag <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Frontend">
+                        <span>WEB DEVELOPMENT</span>
+                    </div>
+                    <div class="course-info">
+                        <h3>Frontend</h3>
+                        <p>Create websites with HTML, CSS and JS.
+                            with HTML, CSS, and JavaScript. Learn how to build responsive and interactive web pages that look great on any device.
+                        </p>
+                        <div class="course-bottom">
+                            <strong>$30</strong>
+                            <button class="add-button" data-id="6" data-name="Frontend" data-price="30">
+                                Add to Bag <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+               
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="teachers section" id="teachers">
+            <div class="section-heading">
+                <span>OUR TEAM</span>
+                <h2>Meet Our <span>Teachers</span></h2>
+                <p>Learn from people who love sharing knowledge.</p>
+            </div>
+
+            <div class="teacher-grid">
+                <div class="teacher-card">
+                    <img src="akbar.jpg" alt="Akbar Teacher">
+                    <div>
+                        <h3>Akbar Teacher</h3>
+                        <p>Akbar Teacher is a passionate educator with extensive experience in teaching various subjects. He is committed to creating an engaging learning environment and fostering student growth.</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <img src="xusanboy teacher.jpg" alt="Husanboy Teacher">
+                    <div>
+                        <h3>Husanboy Teacher</h3>
+                        <p>Xusanboy Teacher Is an the best teacher 
+                            In the world. He is a great teacher and a great person. He is always ready to help his students and he is always ready to share his knowledge with them.
+                        </p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <img src="obid.jpg" alt="Obidxon Teacher">
+                    <div>
+                        <h3>Obidxon Teacher</h3>
+                        <p>Obidxon Teacher is a dedicated educator with years of experience in teaching programming and computer science. He is passionate about helping students understand complex concepts and develop their problem-solving skills.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="learning section">
+            <div class="learning-content">
+                <span>YOUR NEXT STEP</span>
+                <h2>Make Your Future <span>Better.</span></h2>
+                <p>Choose your course, learn every day and keep moving forward.
+                    make your future better by learning new skills and improving your knowledge. Our courses are designed to help you achieve your goals and reach your full potenti
+                </p>
+                <a href="#courses" class="primary-button">Start Learning <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="section-heading">
+                <span>GET IN TOUCH</span>
+                <h2>Contact <span>Us</span></h2>
+                <p>Have a question? Send us a message.</p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Your name" required>
+                <input type="email" placeholder="Your email" required>
+                <textarea placeholder="Your message" rows="6" required></textarea>
+                <button type="submit" class="primary-button">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-about">
+                <a href="#" class="logo">Scs<span>Hub.</span></a>
+                <p>Learn today. Build tomorrow. Create your future with ScsHub.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#courses">Courses</a>
+                <a href="#teachers">Teachers</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Follow Us</h3>
+                <a href="#"><i class="fa-brands fa-telegram"></i> Telegram</a>
+                <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fa-brands fa-youtube"></i> YouTube</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ScsHub. All rights reserved.</p>
+            <p>Made for your future</p>
+        </div>
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <div>
+                <span>YOUR SELECTION</span>
+                <h2>My Bag</h2>
+            </div>
+            <button id="closeCart" class="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <h3>Your bag is empty</h3>
+                <p>Add a course to get started.</p>
+            </div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total</span>
+                <strong id="cartTotal">$0</strong>
+            </div>
+            <button class="checkout-button" id="checkoutButton">Continue <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastText">Added to bag</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
